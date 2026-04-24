@@ -1,0 +1,21 @@
+.sm-student-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+}
+
+.sm-student-table th,
+.sm-student-table td {
+    border: 1px solid #dcdcdc;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+.sm-student-table thead th {
+    background: #f5f5f5;
+    font-weight: 600;
+}
+
+.sm-student-table tbody tr:nth-child(even) {
+    background: #fafafa;
+}
